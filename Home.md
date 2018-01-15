@@ -4,6 +4,8 @@ This is an overview of relevant tooling
 # Chrome
 * Switch tabs
   * <kbd>Ctrl</kbd> + <kbd>Page Up</kbd> | <kbd>Page Down</kbd>
+* Switch tabs
+  * <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>T</kbd>
 
 # Windows
 
