@@ -16,7 +16,7 @@ This is an overview of relevant tooling
 * Select address bar (Windows 10)
   * <kbd>Ctrl</kbd> + <kbd>l</kbd>
 * Create new workspace (Windows 10)
-  * <kbd>Win</kbd> + <kbd>Tab</kbd
+  * <kbd>Win</kbd> + <kbd>Tab</kbd>
 * Switch workspace
   * <kbd>Ctrl</kbd> + <kbd>Win</kbd> + <kbd>Left</kbd> | <kbd>Right</kbd>
 * Go to window N in taskbar
