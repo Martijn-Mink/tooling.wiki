@@ -22,6 +22,16 @@ This is an overview of relevant tooling
 * Swtich between left and right pane in Explorer
   * <kbd>Tab</kbd> and <kbd>Shift</kbd> + <kbd>Tab</kbd>
 
+# Cmd
+
+* Default editing shortcuts in Windows 10
+  * <kbd>Ctrl</kbd> + <kbd>c</kbd> | <kbd>v</kbd>
+* Select line or all text in cmd
+  * <kbd>Ctrl</kbd> + <kbd>a</kbd>
+* Default selecting shortcuts in Windows 10
+  * <kbd>Shift</kbd> + <kbd>Left</kbd> | <kbd>Right</kbd> | <kbd>Up</kbd> | <kbd>Down</kbd> | <kbd>Home</kbd> | <kbd>End</kbd>
+
+
 # Links
 
 * [howtogeek](www.howtogeek.com)
