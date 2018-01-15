@@ -23,8 +23,11 @@ This is an overview of relevant tooling
   * <kbd>Win</kbd> + <kbd>N</kbd>
 * Swtich between left and right pane in Explorer
   * <kbd>Tab</kbd> and <kbd>Shift</kbd> + <kbd>Tab</kbd>
-* Focus taksbar. Then move
+* Focus taksbar, then select
   * <kbd>Win</kbd> + <kbd>T</kbd>, then (<kbd>Up</kbd> | <kbd>Down</kbd>) | (<kbd>Left</kbd> | <kbd>Right</kbd>)
+* Open jump list of item N in taskbar
+  * <kbd>Win</kbd> + <kbd>Alt</kbd> + <kbd>N</kbd>
+
 
 # Cmd
 
