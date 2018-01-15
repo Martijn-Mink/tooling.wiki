@@ -27,6 +27,8 @@ This is an overview of relevant tooling
   * <kbd>Win</kbd> + <kbd>T</kbd>, then (<kbd>Up</kbd> | <kbd>Down</kbd>) | (<kbd>Left</kbd> | <kbd>Right</kbd>)
 * Open jump list of item N in taskbar
   * <kbd>Win</kbd> + <kbd>Alt</kbd> + <kbd>N</kbd>
+* Cycle though grouped items in taskbar
+  * <kbd>Ctrl</kbd> + <kbd>Click</kbd>
 
 
 # Cmd
