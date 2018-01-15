@@ -11,3 +11,8 @@ This is an overview of relevant tooling
 * Select address bar (Windows 10)
   * <kbd>Ctrl</kbd> + <kbd>l</kbd>
 
+
+<details>
+  <summary>Title 1</summary>
+  <p>Content 1 Content 1 Content 1 Content 1 Content 1</p>
+</details>
