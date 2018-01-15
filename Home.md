@@ -9,6 +9,10 @@ This is an overview of relevant tooling
 
 # Windows
 
+* Open cmd for in folder
+  * Type cmd in adressbar
+* Navigate folders with keyboard
+  * Type in adressbar, autocomplete works with <kbd>Tab/kbd>
 * Create new folder
   * <kbd>Shift</kbd> + <kbd>Ctrl</kbd> + <kbd>n</kbd>
 * Select address bar (Windows 7)
