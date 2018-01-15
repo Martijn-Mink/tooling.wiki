@@ -13,5 +13,6 @@ This is an overview of relevant tooling
 * Create new workspace (Windows 10)
   * <kbd>Win</kbd> + <kbd>Tab</kbd
 * Switch workspace
-  * <kbd>Ctrl</kbd> + <kbd>Win</kbd> + <kbd>Left</kbd><kbd>Right</kbd>
-
+  * <kbd>Ctrl</kbd> + <kbd>Win</kbd> + <kbd>Left</kbd>|<kbd>Right</kbd>
+* Go to window N in ? bar
+  * <kbd>Ctrl</kbd> + <kbd>Win</kbd> + <kbd>N</kbd>
