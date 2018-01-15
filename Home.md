@@ -22,4 +22,4 @@ This is an overview of relevant tooling
 
 # Links
 
-* [howtogeek]{www.howtogeek.com}
+* [howtogeek](www.howtogeek.com)
