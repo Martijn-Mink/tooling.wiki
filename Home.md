@@ -10,9 +10,8 @@ This is an overview of relevant tooling
   * <kbd>Alt</kbd> + <kbd>d</kbd>
 * Select address bar (Windows 10)
   * <kbd>Ctrl</kbd> + <kbd>l</kbd>
+* Create new workspace (Windows 10)
+  * <kbd>Win</kbd> + <kbd>Tab</kbd
+* Switch workspace
+  * <kbd>Ctrl</kbd> + <kbd>Win</kbd> + <kbd>Left</kbd><kbd>Right</kbd>
 
-
-<details>
-  <summary>Title 1</summary>
-  <p>Content 1 Content 1 Content 1 Content 1 Content 1</p>
-</details>
