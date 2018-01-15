@@ -19,3 +19,7 @@ This is an overview of relevant tooling
   * <kbd>Ctrl</kbd> + <kbd>Win</kbd> + <kbd>Left</kbd> | <kbd>Right</kbd>
 * Go to window N in ? bar
   * <kbd>Ctrl</kbd> + <kbd>Win</kbd> + <kbd>N</kbd>
+
+# Links
+
+* [howtogeek]{www.howtogeek.com}
