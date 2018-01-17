@@ -25,6 +25,12 @@
   * <kbd>Alt</kbd> + <kbd>P</kbd>
 * Swtich between left and right pane in Explorer
   * <kbd>Tab</kbd> and <kbd>Shift</kbd> + <kbd>Tab</kbd>
+* Control Navigation pane 
+  * <kbd>*</kbd> | <kbd>-</kbd> | <kbd>+</kbd> on numpad
+* Search contents of files; use search indexing
+  * Can be turned off and on in folder options > search tab
+
+## Other
 
 * Create new workspace (Windows 10)
   * <kbd>Win</kbd> + <kbd>Tab</kbd>
