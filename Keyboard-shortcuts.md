@@ -1,6 +1,3 @@
-# Introduction
-
-This is an overview of relevant tooling
 # Chrome
 * Switch tabs
   * <kbd>Ctrl</kbd> + <kbd>Page Up</kbd> | <kbd>Page Down</kbd>
@@ -8,6 +5,8 @@ This is an overview of relevant tooling
   * <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>T</kbd>
 
 # Windows
+
+## cmd
 
 * Open cmd for in folder
   * Type cmd in adressbar
