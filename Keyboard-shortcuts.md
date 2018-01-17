@@ -6,26 +6,33 @@
 
 # Windows
 
-## cmd
+## File Explorer
 
-* Open cmd for in folder
+* Open cmd for in current folder
   * Type cmd in adressbar
-* Navigate folders with keyboard
-  * Type in adressbar, autocomplete works with <kbd>Tab</kbd>
+* Navigate folders and files with keyboard
+  * Type in adressbar, autocomplete works with <kbd>Tab</kbd>. Uses file association 
 * Create new folder
   * <kbd>Shift</kbd> + <kbd>Ctrl</kbd> + <kbd>n</kbd>
 * Select address bar (Windows 7)
-  * <kbd>Alt</kbd> + <kbd>d</kbd>
-* Select address bar (Windows 10)
-  * <kbd>Ctrl</kbd> + <kbd>l</kbd>
+  * <kbd>Alt</kbd> + <kbd>d</kbd> (Windows 7)
+  * <kbd>Ctrl</kbd> + <kbd>l</kbd> (Windows 10)
+* Open shift context menu
+  * <kbd>Shift</kbd> + <kbd>F10</kbd>
+* Expand navigation pane to the current folder
+  * <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>E</kbd>
+* Toggle preview pane 
+  * <kbd>Alt</kbd> + <kbd>P</kbd>
+* Swtich between left and right pane in Explorer
+  * <kbd>Tab</kbd> and <kbd>Shift</kbd> + <kbd>Tab</kbd>
+
 * Create new workspace (Windows 10)
   * <kbd>Win</kbd> + <kbd>Tab</kbd>
 * Switch workspace
   * <kbd>Ctrl</kbd> + <kbd>Win</kbd> + <kbd>Left</kbd> | <kbd>Right</kbd>
 * Go to window N in taskbar
   * <kbd>Win</kbd> + <kbd>N</kbd>
-* Swtich between left and right pane in Explorer
-  * <kbd>Tab</kbd> and <kbd>Shift</kbd> + <kbd>Tab</kbd>
+
 * Focus taksbar, then select
   * <kbd>Win</kbd> + <kbd>T</kbd>, then (<kbd>Up</kbd> | <kbd>Down</kbd>) | (<kbd>Left</kbd> | <kbd>Right</kbd>)
 * Open jump list of item N in taskbar
