@@ -6,6 +6,10 @@
 
 # Windows
 
+## Explorer++
+
+* 
+
 ## File Explorer
 
 * Open cmd for in current folder
