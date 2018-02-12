@@ -1,3 +1,7 @@
 == Mediawiki ==
  
-* https://www.mediawiki.org/wiki/Help:Formatting
+* [https://www.mediawiki.org/wiki/Help:Formatting Syntax]
+
+== AutoHotkey ==
+
+* [https://autohotkey.com/ Homepage]
