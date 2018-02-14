@@ -6,3 +6,6 @@
 
 * [https://autohotkey.com/ Homepage]
 * [https://autohotkey.com/board/topic/97097-faq-variables-dynamic-variables-literal-strings-and-stuff-like-that/ variables]
+
+== Cmd ==
+* https://devtidbits.com/2014/05/21/create-a-better-windows-command-line-prompt/
